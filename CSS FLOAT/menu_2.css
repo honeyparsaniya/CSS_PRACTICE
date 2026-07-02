@@ -1,0 +1,26 @@
+nav{
+
+    background-color: rgb(46, 140, 155);
+    justify-content: center;
+    gap: 20px;
+    height: 40px;
+    padding: 5px;
+    
+   
+    
+}
+ a{
+    text-decoration: none;
+     margin:  70px;
+     font-size: 25px;
+     color: white;
+     margin-left: 110px;
+      
+}
+body{
+    margin: 0;
+    
+}
+a:hover{
+    border-bottom: 3px solid rgb(6, 76, 86) ;
+}

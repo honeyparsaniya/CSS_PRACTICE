@@ -1,0 +1,62 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+.signal{
+    background-color: black;
+    border-radius: 10px;
+    padding: 20px;
+}
+.light{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: gray;
+    margin: 20px;
+}
+.red{
+    animation-name: redlight;
+    animation-duration: 9s;
+    animation-iteration-count: infinite;
+}
+.yellow{
+    animation-name: yellowlight;
+    animation-duration: 9s;
+    animation-iteration-count: infinite;
+}
+.green{
+    animation-name: greenlight;
+    animation-duration: 9s;
+    animation-iteration-count: infinite;
+}
+@keyframes redlight {
+    0% , 33%{
+        background-color: red;
+    }
+    34% , 100%{
+        background-color: gray;
+    }
+}
+@keyframes yellowlight {
+    0% , 33%{
+        background-color: gray;
+    }    
+    34% , 66%{
+        background-color: yellow;
+    }
+    67% , 100%{
+        background-color: gray;
+    }
+}
+@keyframes greenlight {
+    0% ,66%{
+        background-color: gray;
+    }    
+    67% , 100%{
+        background-color: green;
+    }
+}
+
+

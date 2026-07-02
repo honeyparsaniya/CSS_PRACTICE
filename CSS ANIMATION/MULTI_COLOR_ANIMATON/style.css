@@ -1,0 +1,45 @@
+.box{
+    width: 200px;
+    height: 200px;
+    background-color: black;
+}
+@keyframes multicolor {
+    0%{
+        background-color: red;
+    }
+    10%{
+        background-color: yellow;
+    }
+    20%{
+        background-color: blue;
+    }
+    30%{
+        background-color: aqua;
+    }
+    40%{
+        background-color: blueviolet;
+    }
+    50%{
+        background-color: brown;
+    }
+    60%{
+        background-color: rgb(86, 206, 31);
+    }
+    70%{
+        background-color: darkgoldenrod;
+    }
+    80%{
+        background-color: mediumvioletred;
+    }
+    90%{
+        background-color: wheat;
+    }
+    100%{
+        background-color: black;
+    }
+}
+.box{
+    animation-name: multicolor;
+    animation-duration: 20s;
+    animation-iteration-count: infinite;
+}

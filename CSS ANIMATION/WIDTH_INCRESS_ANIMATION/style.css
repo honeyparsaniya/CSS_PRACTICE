@@ -1,0 +1,13 @@
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: blueviolet;
+}
+@keyframes widthincress {
+    from{background-color: rgb(15, 28, 212);width: 50px; height: 50px;}
+    to{background-color: rgb(15, 28, 212);width: 100px;}
+}
+.box{
+    animation-name: widthincress;
+    animation-duration:10s ;
+}

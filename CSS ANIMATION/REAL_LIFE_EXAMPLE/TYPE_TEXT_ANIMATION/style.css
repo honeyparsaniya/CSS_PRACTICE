@@ -1,0 +1,27 @@
+body
+{
+   
+    background-color: black;
+}
+.text{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    ;
+
+    animation-name: slide;
+    animation-duration:7s ;
+    animation-fill-mode: forwards;
+
+}
+@keyframes slide {
+    from{
+        width: 0;
+    }
+    to{
+        width: 400px;
+    }
+    
+}

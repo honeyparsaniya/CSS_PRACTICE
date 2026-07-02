@@ -1,0 +1,9 @@
+input{
+    padding: 10px;
+    font-size: 15px;
+    border: 3px solid blue;
+}
+input:focus{
+    border: 3px solid red;
+    background-color: yellow;
+}

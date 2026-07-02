@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex display</title>
+    <style>
+        div {
+            display: flex;
+            border: 3px solid black;
+            width: fit-content;
+        }
+
+        .box {
+            border: 2px solid red;
+            margin: 20px;
+            padding: 20px;
+        }
+
+        .flex {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .justify {
+            display: flex;
+            justify-content: left;
+
+        }
+
+        .align {
+            display: flex;
+            align-items: end;
+        }
+
+        .gap {
+            gap: 50px;
+        }
+    </style>
+</head>
+
+<body>
+    <p>create a flexible layout</p>
+    <p>chilld element are arrange in row by default</p>
+    <div>
+        <div class="box">box 1</div>
+        <div class="box">box 2</div>
+        <div class="box">box 3</div>
+    </div>
+    <br>
+    <h1>flex direction column</h1>
+    <div class="flex">
+        <div class="box">box 1</div>
+        <div class="box">box 2</div>
+        <div class="box">box 3</div>
+    </div>
+    <br>
+    <h1>justify content</h1>
+    <div class="justify">
+        <div class="box">box 1</div>
+        <div class="box">box 2</div>
+        <div class="box">box 3</div>
+    </div>
+    <br>
+    <h1>align iteam</h1>
+    <div class="align">
+        <div class="box">box 1</div>
+        <div class="box">box 2</div>
+        <div class="box">box 3</div>
+    </div>
+    <br>
+    <h1>gap</h1>
+    <div class="gap">
+        <div class="box">box 1</div>
+        <div class="box">box 2</div>
+        <div class="box">box 3</div>
+    </div>
+</body>
+
+</html>

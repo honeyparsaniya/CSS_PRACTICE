@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>overflow in css</title>
+    <style>
+        h1{
+            background-color: aqua;
+            color: navy;
+            text-align: center;
+            padding: 20px;
+        }
+        .clip{
+            overflow-y: clip;
+            height: 240px;
+            width: fit-content;
+            border: 2px solid black;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <h1>clip Y_overflow</h1>
+        <div class="clip">
+            Line 1 <br>
+            Line 2 <br>
+            Line 3 <br>
+            Line 4 <br>
+            Line 5 <br>
+            Line 6 <br>
+            Line 7 <br>
+            Line 8 <br>
+            Line 9 <br>
+            Line 10 <br>
+            Line 11 <br>
+            Line 12 <br>
+        </div>
+    </div>
+</body>
+
+</html>

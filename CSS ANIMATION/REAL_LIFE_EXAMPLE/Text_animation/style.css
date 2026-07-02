@@ -1,0 +1,27 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: black;
+}
+
+h1 {
+    color: #fff;
+
+    animation-name: slide;
+    animation-duration: 3s;
+    
+}
+
+@keyframes slide {
+    from {
+        transform: translateX(-1000px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}

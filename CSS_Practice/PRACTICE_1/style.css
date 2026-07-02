@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.page-header{
+    background-color: #1e3c72;
+    height: 190px;
+    font-family:Arial, Helvetica, sans-serif ;
+}
+.page-header h1{
+    color: #ffff;
+    text-align: center;
+    padding: 30px;
+}
+.page-header p{
+    color: white;
+    text-align: center;
+    font-size:18px ;
+    margin: 20px;
+
+}
+.page-nav{
+    background-color: #2a5298;
+    height: 50px;
+ 
+}
+.nav-list{
+    list-style-type:none ;
+    gap: 40px;
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+   
+}
+.page-nav a{
+    text-decoration:none ;
+    color: #fff;
+    font-size: 15px;
+    font-family:Arial, Helvetica, sans-serif ;
+    
+}
+.page-nav li{
+    margin-top:15px ;
+}
+.page-nav a:hover{
+    color: rgb(237, 233, 46);
+    border-bottom: 2px solid rgb(218, 215, 5);
+}
+
+.main-section h2{
+    margin-top: 30px;
+    color:#1e3c72 ;
+    font-size: 32px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.business-card{
+    
+    margin-left: 50px;
+    
+
+}
+.card-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top:30px ;
+}
+.business-card{
+    width: fit-content;
+    
+}
+.card-header{
+    background-color: #1e3c72;
+    border-radius: 8px 8px 0 0;
+    
+    
+}
+.company-name{
+    color: #fff;
+    font-family:Arial, Helvetica, sans-serif ;
+    font-size: 1.5rem;
+    height: 60px;
+    padding-top: 15px;
+    padding-left: 10px;
+}
+.tagline{
+    color: #ffffffa5;
+    font-family:Arial, Helvetica, sans-serif ;
+    padding-bottom: 20px;
+    padding-left:10px ;
+    font-size: 12px;
+    font-style: italic;
+}
+.contact-info{
+    border-bottom: 1px solid #e0e0e0;
+    padding: 10px;
+    margin: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+.person-name{
+    color: #1e3c72;
+    font-size: 1.5rem;
+}
+.person-title{
+    color: #2a5298;
+    font: size 0.95rem ;
+    padding-top:10px ;
+}
+.contact-details{
+   
+    padding: 10px;
+    margin: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.detail-item{
+    padding-bottom: 5px;
+    padding-top: 5px;
+}
+.detail-label{
+    color: #1e3c72;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.9rem;
+}
+.detail-value{
+    color: gray;
+    font-size: 0.85rem;
+    
+}
+.card-footer{
+    
+    background-color: #f8f8f8;
+    padding: 15px 20px;
+    border-top: 1px solid #e0e0e0;
+    border-radius: 0 0 8px 8px;
+}
+.address{
+    
+    font-size: 0.85rem;
+    color: #666666;
+    line-height: 1.4;
+}
+.business-card{
+    
+
+    width: 350px;
+    height: auto;
+    background-color: #ffffff;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px ;
+  
+    padding: 0;
+    margin: 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+.business-card:hover{
+    transform: translateY(-10px);
+}

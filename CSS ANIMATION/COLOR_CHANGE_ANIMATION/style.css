@@ -1,0 +1,13 @@
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: black;
+}
+@keyframes colorchange {
+    from{background-color: red;}
+    to{background-color: blue;}
+}
+.box{
+    animation-name:colorchange ;
+    animation-duration: 5s;
+}

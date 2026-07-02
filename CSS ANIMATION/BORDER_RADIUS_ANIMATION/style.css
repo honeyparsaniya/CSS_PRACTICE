@@ -1,0 +1,13 @@
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(10, 95, 199);
+}
+@keyframes radius {
+    from{border-radius: 0;}
+    to{border-radius: 50px;}
+}
+.box{
+    animation-name: radius;
+    animation-duration: 5s;
+}

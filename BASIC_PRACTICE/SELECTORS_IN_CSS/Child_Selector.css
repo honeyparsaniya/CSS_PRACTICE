@@ -1,0 +1,12 @@
+div > p{
+    background-color: yellow;
+    color: red;
+    border: 2px solid red;
+    width: fit-content;
+}
+section p{
+    background-color: red;
+    color: yellow;
+    border: 2px solid yellow;
+    width: fit-content ;
+}

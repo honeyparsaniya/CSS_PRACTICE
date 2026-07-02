@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>menu</title>
+    <style>
+      *{
+    margin: 0;
+    padding: 0;
+}
+
+nav{
+    background-color: navy;
+    padding: 15px;
+}
+
+ul{
+    list-style: none;
+    text-align: center;
+}
+
+li{
+    display: inline-block;
+    margin: 0 15px;
+    position: relative;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    padding: 8px 12px;
+    display: block;
+}
+
+a:hover{
+    background-color: white;
+    color: navy;
+    border-radius: 5px;
+}
+
+/* Submenu */
+
+.submenu{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: navy;
+    min-width: 200px;
+    text-align: left;
+}
+
+.submenu li{
+    display: block;
+    margin: 0;
+}
+
+.submenu a{
+    padding: 10px;
+}
+
+/* Hover on Services */
+
+li:hover .submenu{
+    display: block;
+}
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a>
+                    <ul class="submenu">
+                       <li><a href="#">Web devlopment</a></li> 
+                       <li><a href="#">App devlopment</a></li> 
+                       <li><a href="#">Web design</a></li> 
+                       <li><a href="#">UI/UX Design</a></li> 
+                       <li><a href="#">SEO service</a></li> 
+                    </ul>
+                
+                </li>
+                <li><a href="#">Gallery</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+</body>
+</html>

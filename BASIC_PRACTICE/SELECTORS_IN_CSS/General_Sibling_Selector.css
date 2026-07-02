@@ -1,0 +1,13 @@
+h2 ~ p{
+    color: blue;
+    width: fit-content;
+    background-color: lightblue;
+    border-radius: 5px ;
+    border: 2px solid blue;
+    padding: 10px;
+    font-size: 15px;
+}
+h2{
+    
+    text-decoration: underline solid blue;
+}

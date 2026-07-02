@@ -1,0 +1,113 @@
+
+/* Reset CSS */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+/* Body */
+body{
+    background:#f2f4f8;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+/* Contact Form Container */
+.contact{
+    width:100%;
+    max-width:800px;
+    background:white;
+    padding:40px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+.contact h1{
+    text-align:center;
+    color:#2c3e50;
+    margin-bottom:30px;
+}
+
+/* Name & Email Row */
+.row{
+    display:flex;
+    gap:20px;
+    margin-bottom:20px;
+}
+
+.input-box{
+    flex:1;
+}
+
+/* Inputs */
+label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:bold;
+    color:#333;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:16px;
+    outline:none;
+}
+
+textarea{
+    resize:vertical;
+}
+
+/* Button */
+button{
+    margin-top:20px;
+    padding:12px 25px;
+    background:#2c3e50;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+button:hover{
+    background:#1b2838;
+}
+
+/* Tablet */
+@media screen and (max-width:992px){
+
+.contact{
+    width:90%;
+}
+
+}
+
+/* Mobile */
+@media screen and (max-width:768px){
+
+.contact{
+    padding:25px;
+}
+
+.contact h1{
+    font-size:30px;
+}
+
+.row{
+    flex-direction:column;
+}
+
+button{
+    width:100%;
+}
+
+}

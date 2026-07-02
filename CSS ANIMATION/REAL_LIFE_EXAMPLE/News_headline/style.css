@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.news-bar{
+    width:100%;
+    background:red;
+    color:white;
+    display:flex;
+    
+}
+.lable{
+    background-color: black;
+    padding: 15px 25px;
+    white-space: nowrap;
+    font-weight: bold;
+     z-index:1;
+}
+.ticker{
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+
+    animation-name: newsslide;
+    animation-duration: 15s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+.ticker span{
+    padding: 15px 50px;
+}
+@keyframes newsslide {
+    from{
+        transform: translateX(100%);
+    }
+    to{
+        transform: translateX(-100%);
+    }
+}
+.ticker-container{
+    flex:1;
+    overflow:hidden;
+}

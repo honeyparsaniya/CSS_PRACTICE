@@ -1,0 +1,29 @@
+body{
+    display: flex;
+    justify-content: center;
+    margin: 0;
+ 
+}
+.pop-up{
+    background-color: green;
+    color: white;
+    width: fit-content;
+    height: fit-content;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 15px;
+
+    animation-name: pop-up;
+    animation-duration: 2s;
+
+}
+@keyframes pop-up {
+    0%{
+        transform: translateY(-100px);
+        opacity: 0;
+    }
+    100%{
+        transform: translateY(0);
+        opacity: 1 ;
+    }
+    
+}

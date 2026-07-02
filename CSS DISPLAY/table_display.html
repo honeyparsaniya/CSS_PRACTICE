@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>table display</title>
+    <style>
+        .table{
+            display: table;
+            border: 2px solid red;
+            padding: 15px;
+            margin: 15px;
+        }
+        .row{
+            display: table-row;
+        }
+        .data{
+            display: table-cell;
+            border: 1px solid rgb(65, 13, 207);
+            padding: 10px;
+            margin: 10px;
+        }
+        .cell{
+            display: table-cell;
+            border: 3px solid black;
+            padding: 10px;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+    <p>element behave like a table</p>
+    <p>it is usefull when we want to create table without using table tag</p>
+    <div class="table">
+        <div class="row">
+            <div class="cell">name</div>
+            <div class="cell">age</div>
+            <div class="cell">location</div>
+        </div>
+        <div class="row">
+            <div class="data">honey</div>
+            <div class="data">20</div>
+            <div class="data">nikol</div>
+        </div>
+        <div class="row">
+            <div class="data">dharm</div>
+            <div class="data">19</div>
+            <div class="data">vastral</div>
+        </div>
+        <div class="row">
+            <div class="data">bansi</div>
+            <div class="data">26</div>
+            <div class="data">bharuch</div>
+        </div>
+
+    </div>
+</body>
+</html>

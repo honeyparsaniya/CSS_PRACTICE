@@ -1,0 +1,37 @@
+button:hover{
+    border: 3px solid green;
+    background-color: lightgreen;
+    color: green;
+    border-radius: 5px;
+
+}
+button{
+    padding: 20px;
+    font-size: 15px;
+    width: fit-content;
+    margin: 20px;
+    border: 3px solid blue;
+    background-color: lightblue;
+    color: blue;
+    border-radius: 5px;
+}
+.second:hover{
+    border: 3px solid red;
+    background-color: yellow;
+    color: red;
+    border-radius: 5px;
+
+}
+.third:hover{
+    border: 3px solid yellow;
+    background-color: red;
+    color: yellow;
+    border-radius: 5px;
+
+}
+.forth:hover{
+    border: 3px solid purple;
+    background-color: blanchedalmond;
+    color: purple;
+    border-radius: 5px;
+}
